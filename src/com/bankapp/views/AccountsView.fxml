@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bankapp.controllers.AccountsViewController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="8" BorderPane.alignment="CENTER">
+            <children>
+                <Label text="ID cliente" />
+                <TextField fx:id="txtCustomerId" promptText="1" />
+                <Button onAction="#onBuscar" text="Buscar" />
+                <Button onAction="#onRefrescar" text="Refrescar" />
+                <Label fx:id="lblStatus" style="-fx-text-fill: #555;" />
+            </children>
+            <padding><Insets bottom="8" left="8" right="8" top="8" /></padding>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tblAccounts">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="70" text="ID" />
+                <TableColumn fx:id="colNumber" prefWidth="140" text="Número" />
+                <TableColumn fx:id="colType" prefWidth="100" text="Tipo" />
+                <TableColumn fx:id="colBalance" prefWidth="110" text="Saldo" />
+                <TableColumn fx:id="colStatus" prefWidth="100" text="Estado" />
+                <TableColumn fx:id="colCreatedAt" prefWidth="180" text="Creada" />
+            </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_LEFT" spacing="8">
+            <children>
+                <Button fx:id="btnMovs" disable="true" onAction="#onVerMovimientos" text="Ver Movimientos" />
+                <Button fx:id="btnDep" disable="true" onAction="#onDepositar" text="Depositar" />
+                <Button fx:id="btnRet" disable="true" onAction="#onRetirar" text="Retirar" />
+                <Button fx:id="btnTrf" disable="true" onAction="#onTransferir" text="Transferir" />
+            </children>
+            <padding><Insets bottom="8" left="8" right="8" top="8" /></padding>
+        </HBox>
+    </bottom>
+</BorderPane>

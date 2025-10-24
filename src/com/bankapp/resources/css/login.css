@@ -1,0 +1,79 @@
+/* Fondo general (gris suave) */
+.app-root {
+    -fx-background-color: linear-gradient(to bottom, #eaeff5, #e5ebf3);
+    -fx-font-family: "Segoe UI","Inter","Roboto","Arial";
+}
+
+/* Card */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(16,24,40,0.18), 30, 0.24, 0, 14);
+}
+
+/* Panel derecho (azul) */
+.right-pane {
+    -fx-background-color: #1367e6; /* azul principal */
+    -fx-background-radius: 0 20 20 0;
+    -fx-padding: 40;
+}
+.hero-title { -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold; }
+.hero-sub   { -fx-text-fill: rgba(255,255,255,0.85); -fx-font-size: 12.5px; }
+.hero-dots  { -fx-text-fill: rgba(255,255,255,0.7);  -fx-font-size: 18px; }
+
+/* Panel izquierdo */
+.left-pane { -fx-background-color: white; -fx-background-radius: 20 0 0 20; }
+
+/* Logo */
+.logo-mark { -fx-background-color: #e9f0ff; -fx-background-radius: 8; -fx-padding: 6; }
+.logo-mark .circle { -fx-fill: #1367e6; }
+.logo-name { -fx-text-fill: #0f172a; -fx-font-weight: bold; -fx-font-size: 14px; }
+
+/* Títulos */
+.title   { -fx-text-fill: #0f172a; -fx-font-size: 20px; -fx-font-weight: bold; }
+.subtitle{ -fx-text-fill: #64748b; -fx-font-size: 12.5px; }
+.muted   { -fx-text-fill: #8592a6; -fx-font-size: 12px; }
+
+/* Inputs con icono */
+.input {
+    -fx-background-color: #f6f8fb;
+    -fx-background-radius: 10;
+    -fx-padding: 6 10;
+    -fx-border-color: #e5e9f2;
+    -fx-border-radius: 10;
+}
+.input-ico { -fx-text-fill: #9aa6b2; -fx-font-size: 14px; }
+.text-field, .password-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-prompt-text-fill: #a3adba;
+}
+
+/* Botón primario */
+.btn-primary {
+    -fx-background-color: #1367e6;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.btn-primary:hover { -fx-background-color: #0d56c3; }
+
+/* Botones outline (Google / Facebook) */
+.btn-outline {
+    -fx-background-color: white;
+    -fx-border-color: #d8dee9;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-text-fill: #111827;
+    -fx-cursor: hand;
+}
+.btn-outline:hover { -fx-background-color: #f7f9fc; }
+
+/* Links y errores */
+.hyperlink { -fx-text-fill: #1367e6; }
+.error { -fx-text-fill: #b91c1c; -fx-font-size: 12px; }
+
+/* Ajuste de bordes del card para que coincida con el split */
+.card > .left { -fx-background-radius: 20 0 0 20; }
+.card > .center{ -fx-background-radius: 0 20 20 0; }

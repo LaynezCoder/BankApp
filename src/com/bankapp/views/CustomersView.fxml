@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.bankapp.controllers.CustomersViewController">
+
+    <top>
+        <HBox spacing="8">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <children>
+                <TextField fx:id="txtSearch" promptText="Buscar (DPI, nombre, tel, email)"/>
+                <Button text="Buscar" onAction="#onSearch"/>
+                <Pane HBox.hgrow="ALWAYS"/>
+                <Button text="Nuevo" onAction="#onNewCustomer"/>
+                <Button text="Refrescar" onAction="#onRefresh"/>
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <!-- Se agrega ScrollPane para permitir scroll horizontal si hay muchas columnas -->
+        <ScrollPane fitToWidth="true" fitToHeight="true">
+            <content>
+                <TableView fx:id="table">
+                    <columns>
+                        <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+                        <TableColumn fx:id="colDpi" text="DPI" prefWidth="120"/>
+                        <TableColumn fx:id="colFirst" text="Nombre" prefWidth="130"/>
+                        <TableColumn fx:id="colLast" text="Apellido" prefWidth="130"/>
+                        <TableColumn fx:id="colGender" text="Género" prefWidth="80"/>
+                        <TableColumn fx:id="colBirth" text="Nacimiento" prefWidth="100"/>
+                        <TableColumn fx:id="colPhone" text="Teléfono" prefWidth="100"/>
+                        <TableColumn fx:id="colEmail" text="Email" prefWidth="160"/>
+                        <TableColumn fx:id="colAddress" text="Dirección" prefWidth="180"/>
+                        <TableColumn fx:id="colOccupation" text="Ocupación" prefWidth="120"/>
+                        <TableColumn fx:id="colIncome" text="Ingreso" prefWidth="100"/>
+                        <TableColumn fx:id="colMarital" text="Estado Civil" prefWidth="100"/>
+                        <TableColumn fx:id="colCreated" text="Creado" prefWidth="140"/>
+                    </columns>
+                </TableView>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>
